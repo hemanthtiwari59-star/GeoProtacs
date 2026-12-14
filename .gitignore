@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+data/esm/
+data/mol2_files/
+log/
+runs/
+*.pt
+*.pth
+*.ckpt
